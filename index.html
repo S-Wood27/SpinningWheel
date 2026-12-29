@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+        <title>Decision Picker</title>
+
+        <link rel="stylesheet" href="css/style.css">
+
+    
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Decision Picker</h1>
+            <button>Theme</button>
+        </header>
+
+        <main>
+            <section id="wheel-section">
+
+                <div id="wheel-container">
+                    <canvas id="wheel" width="500" height="500"></canvas>
+                    
+                </div>
+
+                <button id="spin-button">Spin The Wheel</button>
+                <p id="results">Results</p>
+
+            </section>
+            
+            <section id="option-section">
+                <h2>Options</h2>
+
+                <input type="text" placeholder="Enter option here">
+
+                <button id="add">Add</button>
+
+                <ul>
+                    <li><button id="yesno">Yes or No</button></li>
+                    <li><button id="one-two">1 or 2</button></li>
+                    <li><button id="numbered">Numbered</button></li>
+                    <li><button id="custom">Custom</button></li>
+                </ul>
+
+            </section>
+
+        </main>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
